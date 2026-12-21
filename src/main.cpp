@@ -26,6 +26,7 @@ int main(){
  double rev=0;
 
  loadData(v,h,tc,tb,tv,rev);
+ for(const auto &x : v){ if(x.type=="CAR") cc++; else cb++; }  // slots already in use
 
  int c;
  while(true){
